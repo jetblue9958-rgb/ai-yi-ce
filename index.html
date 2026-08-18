@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>六爻輸入工具</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="card">
+        <p class="eyebrow">最小可運作版本</p>
+        <h1>六爻輸入工具</h1>
+        <p class="description">
+          請由下往上輸入六個爻：第一個是初爻，第六個是上爻。每個爻只能選 6、7、8、9。
+        </p>
+
+        <form class="line-form" id="line-form">
+          <label class="line-field">
+            <span>初爻</span>
+            <select aria-label="初爻數字" data-line-index="0">
+              <option value="">請選擇</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+              <option value="8">8</option>
+              <option value="9">9</option>
+            </select>
+          </label>
+          <label class="line-field">
+            <span>二爻</span>
+            <select aria-label="二爻數字" data-line-index="1">
+              <option value="">請選擇</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+              <option value="8">8</option>
+              <option value="9">9</option>
+            </select>
+          </label>
+          <label class="line-field">
+            <span>三爻</span>
+            <select aria-label="三爻數字" data-line-index="2">
+              <option value="">請選擇</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+              <option value="8">8</option>
+              <option value="9">9</option>
+            </select>
+          </label>
+          <label class="line-field">
+            <span>四爻</span>
+            <select aria-label="四爻數字" data-line-index="3">
+              <option value="">請選擇</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+              <option value="8">8</option>
+              <option value="9">9</option>
+            </select>
+          </label>
+          <label class="line-field">
+            <span>五爻</span>
+            <select aria-label="五爻數字" data-line-index="4">
+              <option value="">請選擇</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+              <option value="8">8</option>
+              <option value="9">9</option>
+            </select>
+          </label>
+          <label class="line-field">
+            <span>上爻</span>
+            <select aria-label="上爻數字" data-line-index="5">
+              <option value="">請選擇</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+              <option value="8">8</option>
+              <option value="9">9</option>
+            </select>
+          </label>
+        </form>
+
+        <button class="calculate-button" id="calculate-button" type="button">計算卦象</button>
+
+        <section class="result-panel" aria-live="polite">
+          <h2>輸入結果（由下往上）</h2>
+          <ol class="result-list" id="result-list"></ol>
+        </section>
+
+        <section class="hexagram-panel" id="hexagram-panel" aria-live="polite" hidden>
+          <h2>卦象計算結果</h2>
+          <div class="summary-grid" id="hexagram-summary"></div>
+        </section>
+      </section>
+    </main>
+    <script src="src/hexagram.js"></script>
+    <script src="src/main.js"></script>
+  </body>
+</html>
